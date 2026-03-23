@@ -1,0 +1,251 @@
+/* general settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* changed all fonts */
+body {
+    font-family: 'Bai Jamjuree';
+}
+
+/* worked on the header by pacing it in the middle and adding a background color to the header */
+header {
+    background-color: url(./images/bg-header-desktop.png);
+    background-size: cover;
+    padding: 100px;
+    text-align: center;
+
+    img {
+        width: 80px;
+    }
+}
+
+/* worked on the first section using its classes */
+.history {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 50px;
+
+    h2 {
+        font-size: 40px;
+        color: hsl(210, 10%, 33%);
+    }
+
+    p {
+        font-size: 16px;
+        color: hsl(201, 11%, 66%);
+        margin: 30px;
+    }
+
+    div {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+}
+
+
+    }
+
+      .mac {
+            text-decoration: none;
+            color: white;
+            background-color: hsl(233, 100%, 69%);
+            padding: 10px 20px;
+            border-radius: 16px;
+        }
+
+        .IOS {
+            text-decoration: none;
+            color: white;
+            background-color: hsl(171, 66%, 44%);
+            padding: 10px 20px;
+            border-radius: 16px;
+        }
+
+/* worked on the second section using its classes */
+.snippets {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 100px;
+    gap: 20px;
+
+    h2{
+        font-size: 30px;
+        color: hsl(210, 10%, 33%);
+        margin-top: 100px;
+    }
+
+    p {
+        font-size: 16px;
+        color: hsl(201, 11%, 66%);
+        line-height: 1.5;
+    }
+}
+
+    .snippets-div {
+        display: flex;
+        gap: 100px;
+        margin-top: 30px;
+        align-items: center;
+    }
+
+    .divmaster {
+        text-align: start;
+
+        div {
+            margin: 40px 0;
+        }
+
+        p {
+        font-size: 12px;
+        color: hsl(201, 11%, 66%);
+        }
+
+        h3 {
+            font-size: 16px;
+        color: hsl(210, 10%, 33%);
+        }
+    }
+
+    /* worked on the third section using its classes */
+    .clipboard{
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    }
+
+    h2 {
+        font-size: 25px;
+        color: hsl(210, 10%, 33%);
+    }
+
+    p {
+        font-size: 16px;
+        color: hsl(201, 11%, 66%);
+        margin-bottom: 100px;
+        line-height: 1.3;
+    }
+
+    /* worked on the fourth section using its classes */
+    .supercharge{
+           display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+
+    h2 {
+        font-size: 30px;
+        color: hsl(210, 10%, 33%);
+    }
+
+    p {
+        font-size: 16px;
+        color: hsl(201, 11%, 66%);
+        margin-bottom: 100px;
+        line-height: 1.3;
+    }
+    }
+
+    .supercharge-div{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 30px;
+
+        div{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        h3{
+            color: hsl(210, 10%, 33%);
+        }
+
+        p{
+            color: hsl(201, 11%, 66%);
+        }
+    }
+
+    /* worked on the fifth section using its classes */
+    .logos{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 80px;
+        margin-bottom: 90px;
+    }
+
+    .clipboard-ios{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        margin-bottom: 50px;
+
+        p{
+            color: hsl(201, 11%, 66%);
+            margin-bottom: 30px;
+            line-height: 1.3;
+        }
+
+        h2{
+            font-size: 30px;
+        color: hsl(210, 10%, 33%);
+        }
+
+        div{
+           display: flex;
+           gap: 20px;
+        }
+    }
+
+    /* worked on the footer */
+    .footer{
+        background-color: hsl(201, 11%, 66%);
+        display: flex;
+        margin-top: 100px;
+        justify-content: space-around;
+        align-items: center;
+        padding: 30px;
+
+        img{
+            width: 50px;
+        }
+
+        .icon{
+            width: 5px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-link{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+
+            a{
+                text-decoration: none;
+                color: hsl(210, 10%, 33%);
+                font-weight: 500;
+            }
+        }
+    }
